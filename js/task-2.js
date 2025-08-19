@@ -12,7 +12,22 @@ console.log(checkAge(56));
 
 /*Создай массив из 5 чисел.Выведи сумму всех элементов.*/
 
-const add = [5, 10 , 15, 20, 25];
+
+/*function sumArrayFor(arr) {
+    let sum = 0;
+    for (let i = 0; i < arr.length; i++) {
+        sum += arr[i]
+    }
+    return sum;
+}
+const numbers = [5, 10, 15, 20, 25];
+const total = sumArrayFor(numbers);
+console.log(total);*/
+
+/*let arr = [5, 10, 15, 20, 25];
+let result = arr.reduce((sum, current) => sum + current, 0);
+alert(result);*/
+
 
 
 /*Определи, является ли число чётным или нечётным.
